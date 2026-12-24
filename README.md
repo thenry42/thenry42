@@ -1,100 +1,33 @@
 # Thibault Henry
 
-**Student at 42 Paris** · Full-stack developer · **Open to a 2-year apprenticeship / alternance from September 2026**
+**Software engineering intern at [nao](https://github.com/getnao/nao)** · Student at 42 Paris
 
-I build web and desktop applications (C/C++, Python, TypeScript) and I am looking for a **2-year apprenticeship starting in September 2026** to contribute to a team while continuing my training at 42.
+I build full-stack products in TypeScript and Python, currently an open source analytics agent. I came to software from finance, after a master's in corporate finance and audit.
 
-<a href="https://thibaulthenry.com" target="_blank" rel="noopener noreferrer">Portfolio</a> · [Email](mailto:h_thibault@yahoo.fr)
+[Portfolio](https://thibaulthenry.com) · [LinkedIn](https://www.linkedin.com/in/thibaulthenry010101/) · [Email](mailto:h_thibault@yahoo.fr)
 
----
+## Current work
 
-### ⌨️ <a href="https://github.com/thenry42/promptly_cli" target="_blank" rel="noopener noreferrer">Promptly</a> — AI interface in terminal
-Command-line client to chat with multiple AI providers (Ollama, OpenAI, Anthropic, and more) from the terminal, with Ollama-like syntax.
+[**nao**](https://github.com/getnao/nao) is an open source platform for asking questions about company data in plain language. I have [40+ merged pull requests](https://github.com/getnao/nao/pulls?q=is%3Apr+is%3Amerged+author%3Athenry42), including:
 
-*Earlier desktop and mobile variants were explored.*
+- **Billing:** [Stripe payments](https://github.com/getnao/nao/pull/1760) for the cloud product, then [seat-based plans](https://github.com/getnao/nao/pull/2705)
+- **Access control:** [column-level security](https://github.com/getnao/nao/pull/2346), [AI model access per user group](https://github.com/getnao/nao/pull/2368), and [user groups managed as code](https://github.com/getnao/nao/pull/2679)
+- **Agent reliability:** the agent can [detect errors in the reports it builds](https://github.com/getnao/nao/pull/2932) and [repair them when a scheduled refresh fails](https://github.com/getnao/nao/pull/2939)
+- **Migration:** a [Metabase importer](https://github.com/getnao/nao/pull/1697) for dashboards and saved questions
 
-`Python` `Linux` `Ollama` `OpenAI` `Anthropic`
+## Selected projects
 
----
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Catch a Thief](https://github.com/thenry42/catch-a-thief) | Person detection pipeline and review interface for 640 GB of CCTV footage from a real burglary | Python, FastAPI, YOLOv8, React |
+| [Atelier Dama](https://atelierdama.fr/) | Website and product catalog for a workshop making custom lamps by hand | TypeScript, Next.js |
+| [thibaulthenry.com](https://thibaulthenry.com) | Portfolio with a chatbot that answers questions about my background using RAG | TypeScript, Next.js |
+| [Promptly CLI](https://github.com/thenry42/promptly_cli) | Terminal client for chatting with OpenAI, Anthropic, Mistral, Gemini, DeepSeek and Ollama models | Python |
+| [npuzzle](https://github.com/thenry42/npuzzle) | Sliding puzzle solver comparing A*, weighted A*, greedy and beam search | C++ |
 
-### 🌐 <a href="https://thibaulthenry.com" target="_blank" rel="noopener noreferrer">thibaulthenry.com</a> — Chat with my AI clone (Portfolio)
-Personal site: profile, projects, and skills. AI clone with simple RAG to answer questions about me.
+## Technologies
 
-`TypeScript` `TailwindCSS` `React` `Next.js` `Hostinger`
-
----
-
-### 🌐 <a href="https://atelierdama.fr/" target="_blank" rel="noopener noreferrer">Atelier Dama</a> — showcase website
-Site for a handcrafted custom lamp workshop: highlights their craft and product catalog.
-
-`TypeScript` `TailwindCSS` `React` `Next.js` `Hostinger`
-
----
-
-### 🧩 <a href="https://github.com/thenry42/npuzzle" target="_blank" rel="noopener noreferrer">npuzzle</a> — puzzle game
-High performance n-puzzle solver using A* search and multiple heuristics in C++.
-
-`42` `C++` `A*` `Heuristics`
-
----
-
-### ∑ <a href="https://github.com/thenry42/computorv1" target="_blank" rel="noopener noreferrer">computorv1</a> — equation solver
-Polynomial equation solver (mainly degree 2) with parser, reducer, and evaluator in Python.
-
-`42` `Python` `Parsing` `Math`
-
----
-
-## Contact
-
-- **Email:** [h_thibault@yahoo.fr](mailto:h_thibault@yahoo.fr)
-- **Portfolio:** [thibaulthenry.com](https://thibaulthenry.com)
-- **LeetCode:** [thenry42](https://leetcode.com/thenry42/)
-- **CodinGame:** [Profile](https://www.codingame.com/profile/508e11b521204ab17dd7134eb17432437457194)
-
----
-
-## Skills & tools
-
-<h3>Languages</h3>
-<p>
-<img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-</p>
-
-<h3>Frontend & mobile</h3>
-<p>
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
-
-<h3>DevOps & systems</h3>
-<p>
-<img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/-Unix-4EAA25?style=for-the-badge&logo=unix&logoColor=white" alt="Unix" />
-</p>
-
-<h3>Tools & productivity</h3>
-<p>
-<img src="https://img.shields.io/badge/-Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
-<img src="https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/-Zsh-F15A24?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Zsh" />
-<img src="https://img.shields.io/badge/-Ollama-FF4F64?style=for-the-badge&logo=llama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/-Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
-<img src="https://img.shields.io/badge/-Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</p>
-
----
-
-## Resume
-
-[thibaulthenry.com/resume](https://thibaulthenry.com/resume)
-
-*Open to feedback on my projects and to apprenticeship opportunities (2 years, from September 2026). Feel free to reach out.*
+- **Languages:** TypeScript, Python, C++, C
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Node.js, FastAPI, PostgreSQL
+- **Tools:** Docker, Linux, Git
